@@ -2,7 +2,6 @@ Welcome to the EVFINALJAVA wiki!
 
 Acerca: Se trata de una aplicación de uso libre con el intento de agilizar el sistema de un hospital o área de salud, registrando doctores, pacientes, citas y relacionándolos.
 
-Proyecto:
 ![Diagrama de flujo](https://www.newgrounds.com/dump/draw/8e9c60c976c8cf3ec7ca3bd171ba9a39)
 
 ![Diagrama de clases](https://www.newgrounds.com/dump/draw/a8a29111f450714eac39ab083f0017e0)
